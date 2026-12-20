@@ -1,4 +1,4 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Nitin%20Jewalikar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MEAN%20%26%20MERN%20%7C%20Java&descAlignY=58&descSize=20" width="100%" alt="header" /></div>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=1500&color=58A6FF&center=true&vCenter=true&width=800&height=90&lines=Hi%2C+I%27m+Nitin+Jewalikar;Full+Stack+Developer+%7C+MEAN+%26+MERN+%7C+Java" alt="Nitin Jewalikar" /></div>
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Building+scalable+web+apps;MEAN+%26+MERN+Stack+Developer;Java+Enthusiast;Always+learning%2C+always+shipping" alt="Typing SVG" /></div>
 
 ---
@@ -28,6 +28,7 @@ Since August 2023 I have been working as a **Software Developer at Zingworks LLP
 
 ---
 
+<!--
 ## 🚀 Featured Projects
 
 | 💘 [DevTinder Web](https://github.com/Jewalikar-Nitin/DevTinder-web) | ⚙️ [DevTinder Backend](https://github.com/Jewalikar-Nitin/DevTinder-Backend) |
@@ -37,6 +38,7 @@ Since August 2023 I have been working as a **Software Developer at Zingworks LLP
 | Full stack app built with Next.js, frontend and backend in one project. | Pixel-perfect UI challenges built with HTML and CSS. |
 
 ---
+-->
 
 ## 📊 GitHub Stats
 
@@ -56,5 +58,4 @@ Watch the hungry bug munch through my contribution graph. Every commit I push gi
 
 <div align="center"><a href="https://www.linkedin.com/in/nitin-jewalikar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:jewalikarnitin@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" /></div>
 </picture>
