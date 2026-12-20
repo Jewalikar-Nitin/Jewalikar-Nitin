@@ -1,4 +1,4 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=1500&color=58A6FF&center=true&vCenter=true&width=800&height=90&lines=Hi%2C+I%27m+Nitin+Jewalikar;Full+Stack+Developer+%7C+MEAN+%26+MERN+%7C+Java" alt="Nitin Jewalikar" /></div>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+Nitin+Jewalikar;Full+Stack+Developer+%7C+MEAN+%26+MERN+%7C+Java" alt="Nitin Jewalikar" /></div>
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Building+scalable+web+apps;MEAN+%26+MERN+Stack+Developer;Java+Enthusiast;Always+learning%2C+always+shipping" alt="Typing SVG" /></div>
 
 ---
